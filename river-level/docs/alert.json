@@ -1,1 +1,1 @@
-{"checked": "2026/11/29 09:30", "field": "warn_stg", "over": [{"kind": "stg", "obs_id": "0435300400077", "obs_nm": "貯木場（内）", "pref": "ishikawa", "stg": 0.82, "thr": 0.8, "obs_time": "2026/11/29 09:20"}, {"kind": "stg", "obs_id": "0435300400085", "obs_nm": "八田", "pref": "ishikawa", "stg": 0.84, "thr": 0.8, "obs_time": "2026/11/29 09:20"}, {"kind": "stg", "obs_id": "0435300400082", "obs_nm": "新道橋", "pref": "ishikawa", "stg": 1.81, "thr": 1.8, "obs_time": "2026/11/29 09:20"}]}
+{"checked": "2026/11/29 17:39", "field": "warn_stg", "over": []}
