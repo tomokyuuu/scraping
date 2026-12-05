@@ -189,5 +189,32 @@
    "from": "2026/11/12 00:00",
    "to": "2026/11/30 02:30"
   }
+ },
+ {
+  "since": "2026/12/06 02:18",
+  "trigger": "alert",
+  "until": null,
+  "last_fetch": "2026/12/06 02:18",
+  "max_station": {
+   "obs_id": "1700000043",
+   "obs_nm": "大慶寺川（新石立橋）",
+   "pref": "ishikawa",
+   "max": 5.13,
+   "at": "2026/12/01 07:40",
+   "lv": 5,
+   "lv_name": "氾濫開始/計画高水位"
+  },
+  "over_warn": 6,
+  "over_danger": 2,
+  "flooded": 1,
+  "flooded_names": [
+   "大慶寺川（新石立橋）"
+  ],
+  "cameras": 0,
+  "camera_images": 0,
+  "period": {
+   "from": "2026/11/30 00:00",
+   "to": "2026/12/06 02:10"
+  }
  }
 ]
