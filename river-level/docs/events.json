@@ -247,7 +247,7 @@
   "since": "2026/12/25 19:28",
   "trigger": "alert",
   "until": null,
-  "last_fetch": "2026/12/26 03:07",
+  "last_fetch": "2026/12/26 08:00",
   "max_station": {
    "obs_id": "1700000043",
    "obs_nm": "大慶寺川（新石立橋）",
@@ -257,8 +257,8 @@
    "lv": 5,
    "lv_name": "氾濫開始/計画高水位"
   },
-  "over_warn": 9,
-  "over_danger": 4,
+  "over_warn": 14,
+  "over_danger": 6,
   "flooded": 4,
   "flooded_names": [
    "大徳川（桂川橋）",
@@ -267,10 +267,10 @@
    "大慶寺川（新石立橋）"
   ],
   "cameras": 4,
-  "camera_images": 767,
+  "camera_images": 848,
   "period": {
    "from": "2026/12/19 00:00",
-   "to": "2026/12/26 02:40"
+   "to": "2026/12/26 07:50"
   }
  }
 ]
