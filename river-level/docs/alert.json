@@ -1,1 +1,1 @@
-{"checked": "2026/12/26 07:45", "field": "warn_stg", "over": [{"kind": "stg", "obs_id": "0435300400085", "obs_nm": "八田", "pref": "ishikawa", "stg": 0.84, "thr": 0.8, "obs_time": "2026/12/26 07:30"}, {"kind": "stg", "obs_id": "0435300400001", "obs_nm": "片山津", "pref": "ishikawa", "stg": 1.02, "thr": 1, "obs_time": "2026/12/26 07:30"}]}
+{"checked": "2026/12/26 11:54", "field": "warn_stg", "over": []}
